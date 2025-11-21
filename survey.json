@@ -1,0 +1,68 @@
+{
+  "A": {
+    "title": "A. AI-Powered Coaching & PERMA Framework",
+    "questions": [
+      "AI-powered coaching giúp tôi cảm thấy tích cực hơn khi làm việc. (AI-powered coaching helps me feel more positive at work.)",
+      "AI hỗ trợ giúp tôi tập trung và ít bị xao nhãng hơn trong công việc. (AI support helps me stay focused and less distracted at work.)",
+      "AI giúp tôi cải thiện giao tiếp hoặc phối hợp với đồng nghiệp/manager. (AI helps me improve communication or coordination with colleagues/managers.)",
+      "AI giúp tôi hiểu rõ hơn mục tiêu và ý nghĩa công việc. (AI helps me better understand my work goals and purpose.)",
+      "AI giúp tôi đạt được nhiều kết quả hơn trong công việc. (AI helps me achieve more in my work.)"
+    ]
+  },
+
+  "B": {
+    "title": "B. Job Demands – Resources (JD-R Framework)",
+    "questions": [
+      "Công việc hiện tại gây áp lực lớn cho tôi. (My current job puts a high level of pressure on me.)",
+      "Tôi thường xuyên cảm thấy kiệt sức hoặc mệt mỏi kéo dài khi làm việc. (I often feel exhausted or chronically fatigued at work.)",
+      "AI giúp giảm bớt khối lượng công việc hoặc áp lực thời gian cho tôi. (AI helps reduce my workload or time pressure.)",
+      "Các công cụ AI cung cấp đủ thông tin và hỗ trợ kịp thời cho tôi. (AI tools provide adequate and timely support for me.)"
+    ]
+  },
+
+  "C": {
+    "title": "C. Work–Life Balance (WLB)",
+    "questions": [
+      "Tôi duy trì được sự cân bằng giữa công việc và cuộc sống cá nhân. (I am able to maintain a good work–life balance.)",
+      "AI giúp tôi quản lý thời gian làm việc và nghỉ ngơi hiệu quả hơn. (AI helps me manage work and rest time more effectively.)",
+      "Tôi thường xuyên phải làm việc ngoài giờ hoặc mang việc về nhà. (I often have to work overtime or bring work home.)",
+      "Tôi hài lòng với mức độ cân bằng cuộc sống – công việc hiện tại. (I am satisfied with my current level of work–life balance.)"
+    ]
+  },
+
+  "D": {
+    "title": "D. Cultural Frameworks (Hall – Hofstede – Lewis)",
+    "questions": [
+      "Tôi thích AI đưa hướng dẫn ngắn gọn thay vì quá chi tiết. (I prefer AI to give concise instructions rather than overly detailed ones.)",
+      "AI phù hợp với phong cách giao tiếp tự nhiên của tôi. (AI matches my natural communication style.)",
+      "Tôi cảm thấy dễ chia sẻ vấn đề với AI hơn là với cấp trên. (I find it easier to share issues with AI than with my supervisor.)",
+      "Tôi thích AI đưa lời khuyên có tính cá nhân hóa. (I prefer AI to give personalized advice.)"
+    ]
+  },
+
+  "E": {
+    "title": "E. Mental Health & Emotional Support",
+    "questions": [
+      "Tôi gặp các dấu hiệu căng thẳng như mất ngủ, lo âu hoặc giảm tập trung. (I experience stress symptoms such as insomnia, anxiety, or reduced concentration.)",
+      "Tôi cảm thấy thoải mái khi chia sẻ cảm xúc hoặc khó khăn với AI. (I feel comfortable sharing emotions or concerns with AI.)",
+      "AI giúp tôi nhận diện và quản lý cảm xúc tốt hơn. (AI helps me identify and manage my emotions better.)"
+    ]
+  },
+
+  "F": {
+    "title": "F. AI Acceptance (TAM/UTAUT)",
+    "questions": [
+      "Tôi thấy các công cụ AI dễ sử dụng. (I find AI tools easy to use.)",
+      "Tôi tin rằng AI mang lại lợi ích rõ ràng cho công việc. (I believe AI provides clear benefits to my work.)",
+      "Công ty của tôi khuyến khích và hỗ trợ việc sử dụng AI. (My company encourages and supports the use of AI.)",
+      "Tôi lo ngại rằng AI có thể thay thế công việc của tôi. (I am worried that AI may replace my job.)"
+    ]
+  },
+
+  "G": {
+    "title": "G. Hypnotherapy – Supporting Item",
+    "questions": [
+      "Tôi sẵn sàng thử áp dụng các phương pháp thư giãn như hypnosis nếu công ty cung cấp. (I am willing to try relaxation methods such as hypnosis if the company provides them.)"
+    ]
+  }
+}
